@@ -1,4 +1,4 @@
-Welcome to the Facebook_Clone wiki!
+Welcome to the Psychic-Cipher Wiki!
 
 + [Background And Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvp)
