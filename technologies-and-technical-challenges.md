@@ -7,3 +7,4 @@ React will be used to display our front-end components. Node.js allows us to pro
 ### Technical Challenges
 * Seeding our tarot cards into the database will require an immense amount of work. Each of the 78 possible tarot cards must be individually seeded in order for our app to function completely.
 * Information from our database must be routed correctly into the front-end, then displayed in an organized fashion.
+* Developing a fully functional messaging function so users will easily be able to communicate with others.
