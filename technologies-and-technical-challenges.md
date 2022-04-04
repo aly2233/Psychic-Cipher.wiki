@@ -1,7 +1,7 @@
-### Technologies
-# Backend: MongoDB and Express.js
+## Technologies
+### Backend: MongoDB and Express.js
 All of our back-end information will be stored using MongoDB. This will include tarot card seeding, user authentication information, inter-user messaging, and personal tarot reading history. Express.js will act as a our back-end web framework, allowing us to more easily set up middleware and define routes.
-# Frontend: React.js and Node.js
+### Frontend: React.js and Node.js
 React will be used to display our front-end components. Node.js allows us to process our JavaScript code outside of the browser.
 
 ### Technical Challenges
